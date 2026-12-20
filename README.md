@@ -4,10 +4,10 @@
 
 # Hermes 技能合集
 
-**25 个实战验证的 Agent 技能，一条命令装好——不用逐个 clone。**
+**27 个实战验证的 Agent 技能，一条命令装好——不用逐个 clone。**
 
 ![Status](https://img.shields.io/badge/status-production-green)
-![Skills](https://img.shields.io/badge/skills-25-blue)
+![Skills](https://img.shields.io/badge/skills-27-blue)
 ![Install](https://img.shields.io/badge/一键安装-bash%20install--all-green)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
@@ -25,7 +25,7 @@
 
 | 逐个找仓安装 | 本仓库合集 |
 |---|---|
-| 25 个仓逐个 clone | `bash install-all.sh` 一次全装到 `~/.hermes/skills` |
+| 27 个仓逐个 clone | `bash install-all.sh` 一次全装到 `~/.hermes/skills` |
 | 分散更新，版本漂移 | 同一 repo 一次 pull 全部更新 |
 | 只要其中一个也得全拉 | `bash install-one.sh <name>` 按需装单个 |
 | 别人搜 Hermes 技能逐个找 | 合集页是统一入口，一次看到全部 |
@@ -47,6 +47,7 @@
 | `docker-container-ops` | Docker容器操作 |
 | `hermes-config-workflow` | Hermes配置修改正确姿势 |
 | `external-skill-adoption` | 外部技能学习与吸收规范 |
+| `requirement-probe` | 动手前先问清口径，防返工（开工 3 行契约） |
 
 ### 内容生产
 
